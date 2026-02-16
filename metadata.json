@@ -1,0 +1,7 @@
+{
+  "name": "BASSEAL HVAC - Lagos Expert AC & Heating",
+  "description": "Professional HVAC services in Lagos, Nigeria. Specializing in A/C installation, maintenance, and repair with a 5.0 star rating.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
